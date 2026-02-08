@@ -54,3 +54,72 @@ The predicted species image is displayed after prediction.
 
 ## Project Structure
 
+IRIES/
+│
+├── app3.py
+├── iris_ann_model.keras
+├── Iris.csv
+├── requirements.txt
+│
+└── images/
+├── setosa.jpg
+├── versicolor.jpg
+├── virginica.jpg
+
+
+
+---
+
+## Application Workflow
+
+1. User enters flower measurements  
+2. Input data is scaled using StandardScaler  
+3. ANN model predicts the species  
+4. Predicted species name and corresponding image are displayed  
+
+---
+
+## Deployment
+
+The application can be deployed using:
+
+- Streamlit Community Cloud  
+- GitHub Repository Hosting  
+
+(Add your deployed link here)
+
+---
+
+## Advantages
+
+- High accuracy classification  
+- Simple and interactive interface  
+- Real-time prediction  
+- Demonstrates full ML pipeline  
+
+---
+
+## Future Improvements
+
+- Add prediction probability visualization  
+- Multi-page dashboard  
+- Deploy multiple ML models  
+- Improve UI design  
+
+---
+
+## Author
+
+**Manoj Das**  
+B.Tech Information Technology  
+Kalyani Government Engineering College (KGEC)
+
+---
+
+## Keywords
+
+Artificial Neural Network, Machine Learning, Classification, Streamlit, Iris Dataset
+
+
+
+Deploy Link : https://irisspeciesprediction-86rmmqhsvmuy3rhoknyz7d.streamlit.app/
